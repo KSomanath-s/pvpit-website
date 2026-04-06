@@ -1,0 +1,267 @@
+header {
+    color: #fff;
+    background-color: #082d53;
+}
+
+footer {
+    background-color: #082d53;
+}
+
+.border-top {
+    border-top: 1px solid #A7A7A730 !important;
+}
+
+.light-gray {
+    color: #d9d9d9 !important;
+}
+
+.icon-style {
+    border: 2px solid #dccdcd;
+    border-radius: 50%;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+}
+
+.bg-icon-custom {
+    background-color: #FFD974;
+    font-size: 22px;
+}
+
+.course-card {
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    border-radius: 10px;
+    padding: 20px;
+    height: 100%;
+    position: relative;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon-box svg {
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+}
+
+.arrow-icon {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+}
+
+.arrow-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.right_arrow {
+    background-color: #082D53;
+    color: #fff;
+}
+
+.course_icon {
+    position: absolute;
+    right: 50%;
+    bottom: 0px;
+    color: #082D53;
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+
+.nirmiti_text {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.important_link {
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.click_btn {
+    background-color: #082D53;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 25px;
+}
+
+.our_mission {
+    background-color: #082d53;
+    color: #fff;
+}
+
+.color {
+    color: #082D53;
+}
+
+.phone-icon {
+    background-color: #082d53;
+}
+
+.adminsion {
+    background-color: #FFD974;
+    border: 1px solid #FFD974;
+    color: black;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.pay_online {
+    background-color: #00E55F;
+    border: 1px solid #00E55F;
+    color: white;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.transport_fee {
+    background-color: #2738AD;
+    border: 1px solid #2738AD;
+    color: white;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.navbar {
+    background-color: #0d2d50;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    margin-right: 15px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffc107;
+}
+
+.navbar-nav {
+    flex-wrap: wrap;
+}
+
+.custom-section {
+    min-height: 500px;
+    /* 🔥 Background Image */
+    background-image: url('../Images/an-autonomous-institution_pvpit.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+/* Overlay (like Elementor) */
+.custom-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background: rgba(0, 0, 0, 0.4); */
+    /* dark overlay */
+}
+
+.divider-line {
+    border-top: 2px solid #fff;
+    width: 120px;
+}
+
+
+.leading_feature {
+    background-color: #FFD974;
+    max-width: 300px;
+    width: 90%;
+    position: absolute;
+    bottom: -50px;
+    right: 50%;
+    transform: translateX(50%);
+    border-radius: 30px;
+}
+
+/* Button */
+.placement {
+    background-color: #082D53;
+    color: #fff;
+    text-decoration: underline;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+/* Card */
+.school {
+    background-color: #fff;
+    max-width: 500px;
+    width: 90%;
+    padding: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: absolute;
+    bottom: 20px;
+    left: 30%;
+    transform: translateX(-50%);
+}
+navbar-toggler{
+    color: #fff;
+}
+
+/* 🔥 MOBILE FIX */
+@media (max-width: 768px) {
+
+    .leading_feature {
+        position: absolute;   /* remove absolute */
+        margin: 20px auto;
+        transform: none;
+        right: 31px;
+        bottom: -43%;
+        text-align: center;
+        max-width: 500px;
+        width: 90%;
+        border-bottom-left-radius:20px;
+        border-bottom-right-radius:20px;
+        border-top-left-radius:0;
+        border-top-right-radius:0;
+    }
+
+    .school {
+        position: absolute;   /* remove absolute */
+        margin: 20px auto;
+        transform: none;
+        left: auto;
+        max-width: 500px;
+        width: 90%;
+        bottom: 0;
+    }
+
+    .placement {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+    .icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+}
